@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Designing a 130 GHz Low Noise Amplifier using Open-Source Tools"
+type: software
+authors:
+  - family-names: "Saini"
+    given-names: "Rachit"
+    orcid: "https://orcid.org/0009-0007-2861-1638"
+    affiliation: "Thapar Institute of Engineering & Technology"
+date-released: "2026-01-01"  # TODO: update
+repository-code: "https://github.com/rachitsaini005/REPO-NAME"  # TODO: update
+license: MIT
+keywords:
+  - LNA
+  - SiGe BiCMOS
+  - IHP SG13G2
+  - openEMS
+  - Qucs-S
+  - Ngspice
+  - open-source EDA
