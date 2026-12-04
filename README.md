@@ -228,6 +228,7 @@ This project establishes a working open-source flow from schematic to layout to 
 ### Reference PDK
 
 [2] IHP GmbH, **IHP Open Source PDK** (SG13G2 130 nm SiGe BiCMOS): <https://github.com/IHP-GmbH/IHP-Open-PDK>. Released under Apache-2.0; classified by IHP as *early access* for SG13G2. Documentation: <https://ihp-open-pdk-docs.readthedocs.io/en/latest/>.
+Also examples from: <https://github.com/IHP-GmbH/TO_May2025>.
 
 ### Related papers (in [`references/`](references))
 
